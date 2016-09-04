@@ -1,5 +1,3 @@
-Welcome to the Numbers-Teach wiki!
-
 # Description
 
 The goal of this project is to teach the numbers between 0 and 20 in several languages today 5 languages are supported (English, French, German, Portuguese and Luxembourgish).
